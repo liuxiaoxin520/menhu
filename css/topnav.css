@@ -1,0 +1,85 @@
+.top-nav-box{
+  position: relative;
+  height: 80px;
+  z-index: 99;
+}
+.top-nav{
+  height: 80px;
+  width: 100%;
+  background: white;
+  display: flex;
+  align-items: center;
+  z-index: 200;
+}
+
+.top-nav .logo{
+  display: block;
+  width: auto;
+  height: 60px;
+  margin: 10px 0 10px 180px;
+}
+
+.top-nav .nav-list{
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.top-nav .nav-list li{
+  width: 110px;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+  position: relative
+}
+
+.top-nav .nav-list li .solution-second-menu,.top-nav .nav-list li .product-second-menu{
+  display: none;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  padding: 10px 20px;
+  background: white;
+  border-radius: 5px;
+  border: 1px solid #f5f5f5;
+  z-index: 500;
+}
+
+.top-nav .nav-list li .solution-second-menu a,.top-nav .nav-list li .product-second-menu a{
+  display: block;
+  height: 46px;
+  width: 200px;
+  line-height: 46px;
+  text-align: left;
+  font-size: 16px;
+  color: #1d1d1d;
+}
+
+.top-nav .nav-list li .solution-second-menu a:hover,.top-nav .nav-list li .product-second-menu a:hover{
+  color: var(--theme-color);
+}
+
+.top-nav .nav-list a{
+  display: block;
+  width: 110px;
+  height: 60px;
+  line-height: 60px;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+  color: #1d1d1d;
+}
+
+.top-nav .nav-list li a:hover{
+  color: var(--theme-color);
+}
+
+.top-nav .nav-list .activeNav{
+  color: var(--theme-color) !important;
+  font-weight: bold;
+}
+
+.top-nav .nav-list .solution-second-menu .activeNav,.top-nav .nav-list .product-second-menu .activeNav{
+  color: var(--theme-color);
+  font-weight: bold;
+}

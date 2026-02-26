@@ -1,0 +1,1022 @@
+[
+  {
+    "label": "中国",
+    "value": "CN"
+  },
+  {
+    "label": "中国香港特别行政区",
+    "value": "HK"
+  },
+  {
+    "label": "中国澳门特别行政区",
+    "value": "MO"
+  },
+  {
+    "label": "中国台湾",
+    "value": "TW"
+  },
+  {
+    "label": "阿尔巴尼亚",
+    "value": "AL"
+  },
+  {
+    "label": "阿尔及利亚",
+    "value": "DZ"
+  },
+  {
+    "label": "阿富汗",
+    "value": "AF"
+  },
+  {
+    "label": "阿根廷",
+    "value": "AR"
+  },
+  {
+    "label": "阿拉伯联合酋长国",
+    "value": "AE"
+  },
+  {
+    "label": "阿鲁巴",
+    "value": "AW"
+  },
+  {
+    "label": "阿曼",
+    "value": "OM"
+  },
+  {
+    "label": "阿塞拜疆",
+    "value": "AZ"
+  },
+  {
+    "label": "阿森松岛",
+    "value": "AC"
+  },
+  {
+    "label": "埃及",
+    "value": "EG"
+  },
+  {
+    "label": "埃塞俄比亚",
+    "value": "ET"
+  },
+  {
+    "label": "爱尔兰",
+    "value": "IE"
+  },
+  {
+    "label": "爱沙尼亚",
+    "value": "EE"
+  },
+  {
+    "label": "安道尔",
+    "value": "AD"
+  },
+  {
+    "label": "安哥拉",
+    "value": "AO"
+  },
+  {
+    "label": "安圭拉",
+    "value": "AI"
+  },
+  {
+    "label": "安提瓜和巴布达",
+    "value": "AG"
+  },
+  {
+    "label": "奥地利",
+    "value": "AT"
+  },
+  {
+    "label": "奥兰群岛",
+    "value": "AX"
+  },
+  {
+    "label": "澳大利亚",
+    "value": "AU"
+  },
+  {
+    "label": "巴巴多斯",
+    "value": "BB"
+  },
+  {
+    "label": "巴布亚新几内亚",
+    "value": "PG"
+  },
+  {
+    "label": "巴哈马",
+    "value": "BS"
+  },
+  {
+    "label": "巴基斯坦",
+    "value": "PK"
+  },
+  {
+    "label": "巴拉圭",
+    "value": "PY"
+  },
+  {
+    "label": "巴勒斯坦领土",
+    "value": "PS"
+  },
+  {
+    "label": "巴林",
+    "value": "BH"
+  },
+  {
+    "label": "巴拿马",
+    "value": "PA"
+  },
+  {
+    "label": "巴西",
+    "value": "BR"
+  },
+  {
+    "label": "白俄罗斯",
+    "value": "BY"
+  },
+  {
+    "label": "百慕大",
+    "value": "BM"
+  },
+  {
+    "label": "保加利亚",
+    "value": "BG"
+  },
+  {
+    "label": "北马里亚纳群岛",
+    "value": "MP"
+  },
+  {
+    "label": "贝宁",
+    "value": "BJ"
+  },
+  {
+    "label": "比利时",
+    "value": "BE"
+  },
+  {
+    "label": "冰岛",
+    "value": "IS"
+  },
+  {
+    "label": "波多黎各",
+    "value": "PR"
+  },
+  {
+    "label": "波兰",
+    "value": "PL"
+  },
+  {
+    "label": "波斯尼亚和黑塞哥维那",
+    "value": "BA"
+  },
+  {
+    "label": "玻利维亚",
+    "value": "BO"
+  },
+  {
+    "label": "伯利兹",
+    "value": "BZ"
+  },
+  {
+    "label": "博茨瓦纳",
+    "value": "BW"
+  },
+  {
+    "label": "不丹",
+    "value": "BT"
+  },
+  {
+    "label": "布基纳法索",
+    "value": "BF"
+  },
+  {
+    "label": "布隆迪",
+    "value": "BI"
+  },
+  {
+    "label": "朝鲜",
+    "value": "KP"
+  },
+  {
+    "label": "赤道几内亚",
+    "value": "GQ"
+  },
+  {
+    "label": "丹麦",
+    "value": "DK"
+  },
+  {
+    "label": "德国",
+    "value": "DE"
+  },
+  {
+    "label": "迪戈加西亚岛",
+    "value": "DG"
+  },
+  {
+    "label": "东帝汶",
+    "value": "TL"
+  },
+  {
+    "label": "多哥",
+    "value": "TG"
+  },
+  {
+    "label": "多米尼加共和国",
+    "value": "DO"
+  },
+  {
+    "label": "多米尼克",
+    "value": "DM"
+  },
+  {
+    "label": "俄罗斯",
+    "value": "RU"
+  },
+  {
+    "label": "厄瓜多尔",
+    "value": "EC"
+  },
+  {
+    "label": "厄立特里亚",
+    "value": "ER"
+  },
+  {
+    "label": "法国",
+    "value": "FR"
+  },
+  {
+    "label": "法罗群岛",
+    "value": "FO"
+  },
+  {
+    "label": "法属波利尼西亚",
+    "value": "PF"
+  },
+  {
+    "label": "法属圭亚那",
+    "value": "GF"
+  },
+  {
+    "label": "法属南部领地",
+    "value": "TF"
+  },
+  {
+    "label": "梵蒂冈",
+    "value": "VA"
+  },
+  {
+    "label": "菲律宾",
+    "value": "PH"
+  },
+  {
+    "label": "斐济",
+    "value": "FJ"
+  },
+  {
+    "label": "芬兰",
+    "value": "FI"
+  },
+  {
+    "label": "佛得角",
+    "value": "CV"
+  },
+  {
+    "label": "福克兰群岛",
+    "value": "FK"
+  },
+  {
+    "label": "冈比亚",
+    "value": "GM"
+  },
+  {
+    "label": "刚果（布）",
+    "value": "CG"
+  },
+  {
+    "label": "刚果（金）",
+    "value": "CD"
+  },
+  {
+    "label": "哥伦比亚",
+    "value": "CO"
+  },
+  {
+    "label": "哥斯达黎加",
+    "value": "CR"
+  },
+  {
+    "label": "格恩西岛",
+    "value": "GG"
+  },
+  {
+    "label": "格林纳达",
+    "value": "GD"
+  },
+  {
+    "label": "格陵兰",
+    "value": "GL"
+  },
+  {
+    "label": "格鲁吉亚",
+    "value": "GE"
+  },
+  {
+    "label": "古巴",
+    "value": "CU"
+  },
+  {
+    "label": "瓜德罗普",
+    "value": "GP"
+  },
+  {
+    "label": "关岛",
+    "value": "GU"
+  },
+  {
+    "label": "圭亚那",
+    "value": "GY"
+  },
+  {
+    "label": "哈萨克斯坦",
+    "value": "KZ"
+  },
+  {
+    "label": "海地",
+    "value": "HT"
+  },
+  {
+    "label": "韩国",
+    "value": "KR"
+  },
+  {
+    "label": "荷兰",
+    "value": "NL"
+  },
+  {
+    "label": "荷属加勒比区",
+    "value": "BQ"
+  },
+  {
+    "label": "荷属圣马丁",
+    "value": "SX"
+  },
+  {
+    "label": "黑山",
+    "value": "ME"
+  },
+  {
+    "label": "洪都拉斯",
+    "value": "HN"
+  },
+  {
+    "label": "基里巴斯",
+    "value": "KI"
+  },
+  {
+    "label": "吉布提",
+    "value": "DJ"
+  },
+  {
+    "label": "吉尔吉斯斯坦",
+    "value": "KG"
+  },
+  {
+    "label": "几内亚",
+    "value": "GN"
+  },
+  {
+    "label": "几内亚比绍",
+    "value": "GW"
+  },
+  {
+    "label": "加拿大",
+    "value": "CA"
+  },
+  {
+    "label": "加纳",
+    "value": "GH"
+  },
+  {
+    "label": "加纳利群岛",
+    "value": "IC"
+  },
+  {
+    "label": "加蓬",
+    "value": "GA"
+  },
+  {
+    "label": "柬埔寨",
+    "value": "KH"
+  },
+  {
+    "label": "捷克",
+    "value": "CZ"
+  },
+  {
+    "label": "津巴布韦",
+    "value": "ZW"
+  },
+  {
+    "label": "喀麦隆",
+    "value": "CM"
+  },
+  {
+    "label": "卡塔尔",
+    "value": "QA"
+  },
+  {
+    "label": "开曼群岛",
+    "value": "KY"
+  },
+  {
+    "label": "科科斯（基林）群岛",
+    "value": "CC"
+  },
+  {
+    "label": "科摩罗",
+    "value": "KM"
+  },
+  {
+    "label": "科索沃",
+    "value": "XK"
+  },
+  {
+    "label": "科特迪瓦",
+    "value": "CI"
+  },
+  {
+    "label": "科威特",
+    "value": "KW"
+  },
+  {
+    "label": "克罗地亚",
+    "value": "HR"
+  },
+  {
+    "label": "肯尼亚",
+    "value": "KE"
+  },
+  {
+    "label": "库克群岛",
+    "value": "CK"
+  },
+  {
+    "label": "库拉索",
+    "value": "CW"
+  },
+  {
+    "label": "拉脱维亚",
+    "value": "LV"
+  },
+  {
+    "label": "莱索托",
+    "value": "LS"
+  },
+  {
+    "label": "老挝",
+    "value": "LA"
+  },
+  {
+    "label": "黎巴嫩",
+    "value": "LB"
+  },
+  {
+    "label": "立陶宛",
+    "value": "LT"
+  },
+  {
+    "label": "利比里亚",
+    "value": "LR"
+  },
+  {
+    "label": "利比亚",
+    "value": "LY"
+  },
+  {
+    "label": "联合国",
+    "value": "UN"
+  },
+  {
+    "label": "列支敦士登",
+    "value": "LI"
+  },
+  {
+    "label": "留尼汪",
+    "value": "RE"
+  },
+  {
+    "label": "卢森堡",
+    "value": "LU"
+  },
+  {
+    "label": "卢旺达",
+    "value": "RW"
+  },
+  {
+    "label": "罗马尼亚",
+    "value": "RO"
+  },
+  {
+    "label": "马达加斯加",
+    "value": "MG"
+  },
+  {
+    "label": "马恩岛",
+    "value": "IM"
+  },
+  {
+    "label": "马尔代夫",
+    "value": "MV"
+  },
+  {
+    "label": "马耳他",
+    "value": "MT"
+  },
+  {
+    "label": "马拉维",
+    "value": "MW"
+  },
+  {
+    "label": "马来西亚",
+    "value": "MY"
+  },
+  {
+    "label": "马里",
+    "value": "ML"
+  },
+  {
+    "label": "马其顿",
+    "value": "MK"
+  },
+  {
+    "label": "马绍尔群岛",
+    "value": "MH"
+  },
+  {
+    "label": "马提尼克",
+    "value": "MQ"
+  },
+  {
+    "label": "马约特",
+    "value": "YT"
+  },
+  {
+    "label": "毛里求斯",
+    "value": "MU"
+  },
+  {
+    "label": "毛里塔尼亚",
+    "value": "MR"
+  },
+  {
+    "label": "美国",
+    "value": "US"
+  },
+  {
+    "label": "美国本土外小岛屿",
+    "value": "UM"
+  },
+  {
+    "label": "美属萨摩亚",
+    "value": "AS"
+  },
+  {
+    "label": "美属维尔京群岛",
+    "value": "VI"
+  },
+  {
+    "label": "蒙古",
+    "value": "MN"
+  },
+  {
+    "label": "蒙特塞拉特",
+    "value": "MS"
+  },
+  {
+    "label": "孟加拉国",
+    "value": "BD"
+  },
+  {
+    "label": "秘鲁",
+    "value": "PE"
+  },
+  {
+    "label": "密克罗尼西亚",
+    "value": "FM"
+  },
+  {
+    "label": "缅甸",
+    "value": "MM"
+  },
+  {
+    "label": "摩尔多瓦",
+    "value": "MD"
+  },
+  {
+    "label": "摩洛哥",
+    "value": "MA"
+  },
+  {
+    "label": "摩纳哥",
+    "value": "MC"
+  },
+  {
+    "label": "莫桑比克",
+    "value": "MZ"
+  },
+  {
+    "label": "墨西哥",
+    "value": "MX"
+  },
+  {
+    "label": "纳米比亚",
+    "value": "NA"
+  },
+  {
+    "label": "南非",
+    "value": "ZA"
+  },
+  {
+    "label": "南极洲",
+    "value": "AQ"
+  },
+  {
+    "label": "南乔治亚和南桑威奇群岛",
+    "value": "GS"
+  },
+  {
+    "label": "南苏丹",
+    "value": "SS"
+  },
+  {
+    "label": "瑙鲁",
+    "value": "NR"
+  },
+  {
+    "label": "尼加拉瓜",
+    "value": "NI"
+  },
+  {
+    "label": "尼泊尔",
+    "value": "NP"
+  },
+  {
+    "label": "尼日尔",
+    "value": "NE"
+  },
+  {
+    "label": "尼日利亚",
+    "value": "NG"
+  },
+  {
+    "label": "纽埃",
+    "value": "NU"
+  },
+  {
+    "label": "挪威",
+    "value": "NO"
+  },
+  {
+    "label": "诺福克岛",
+    "value": "NF"
+  },
+  {
+    "label": "帕劳",
+    "value": "PW"
+  },
+  {
+    "label": "皮特凯恩群岛",
+    "value": "PN"
+  },
+  {
+    "label": "葡萄牙",
+    "value": "PT"
+  },
+  {
+    "label": "日本",
+    "value": "JP"
+  },
+  {
+    "label": "瑞典",
+    "value": "SE"
+  },
+  {
+    "label": "瑞士",
+    "value": "CH"
+  },
+  {
+    "label": "萨尔瓦多",
+    "value": "SV"
+  },
+  {
+    "label": "萨摩亚",
+    "value": "WS"
+  },
+  {
+    "label": "塞尔维亚",
+    "value": "RS"
+  },
+  {
+    "label": "塞拉利昂",
+    "value": "SL"
+  },
+  {
+    "label": "塞内加尔",
+    "value": "SN"
+  },
+  {
+    "label": "塞浦路斯",
+    "value": "CY"
+  },
+  {
+    "label": "塞舌尔",
+    "value": "SC"
+  },
+  {
+    "label": "沙特阿拉伯",
+    "value": "SA"
+  },
+  {
+    "label": "圣巴泰勒米",
+    "value": "BL"
+  },
+  {
+    "label": "圣诞岛",
+    "value": "CX"
+  },
+  {
+    "label": "圣多美和普林西比",
+    "value": "ST"
+  },
+  {
+    "label": "圣赫勒拿",
+    "value": "SH"
+  },
+  {
+    "label": "圣基茨和尼维斯",
+    "value": "KN"
+  },
+  {
+    "label": "圣卢西亚",
+    "value": "LC"
+  },
+  {
+    "label": "圣马丁岛",
+    "value": "MF"
+  },
+  {
+    "label": "圣马力诺",
+    "value": "SM"
+  },
+  {
+    "label": "圣皮埃尔和密克隆群岛",
+    "value": "PM"
+  },
+  {
+    "label": "圣文森特和格林纳丁斯",
+    "value": "VC"
+  },
+  {
+    "label": "斯里兰卡",
+    "value": "LK"
+  },
+  {
+    "label": "斯洛伐克",
+    "value": "SK"
+  },
+  {
+    "label": "斯洛文尼亚",
+    "value": "SI"
+  },
+  {
+    "label": "斯瓦尔巴和扬马延",
+    "value": "SJ"
+  },
+  {
+    "label": "斯威士兰",
+    "value": "SZ"
+  },
+  {
+    "label": "苏丹",
+    "value": "SD"
+  },
+  {
+    "label": "苏里南",
+    "value": "SR"
+  },
+  {
+    "label": "所罗门群岛",
+    "value": "SB"
+  },
+  {
+    "label": "索马里",
+    "value": "SO"
+  },
+  {
+    "label": "塔吉克斯坦",
+    "value": "TJ"
+  },
+  {
+    "label": "泰国",
+    "value": "TH"
+  },
+  {
+    "label": "坦桑尼亚",
+    "value": "TZ"
+  },
+  {
+    "label": "汤加",
+    "value": "TO"
+  },
+  {
+    "label": "特克斯和凯科斯群岛",
+    "value": "TC"
+  },
+  {
+    "label": "特里斯坦-达库尼亚群岛",
+    "value": "TA"
+  },
+  {
+    "label": "特立尼达和多巴哥",
+    "value": "TT"
+  },
+  {
+    "label": "突尼斯",
+    "value": "TN"
+  },
+  {
+    "label": "图瓦卢",
+    "value": "TV"
+  },
+  {
+    "label": "土耳其",
+    "value": "TR"
+  },
+  {
+    "label": "土库曼斯坦",
+    "value": "TM"
+  },
+  {
+    "label": "托克劳",
+    "value": "TK"
+  },
+  {
+    "label": "瓦利斯和富图纳",
+    "value": "WF"
+  },
+  {
+    "label": "瓦努阿图",
+    "value": "VU"
+  },
+  {
+    "label": "危地马拉",
+    "value": "GT"
+  },
+  {
+    "label": "委内瑞拉",
+    "value": "VE"
+  },
+  {
+    "label": "文莱",
+    "value": "BN"
+  },
+  {
+    "label": "乌干达",
+    "value": "UG"
+  },
+  {
+    "label": "乌克兰",
+    "value": "UA"
+  },
+  {
+    "label": "乌拉圭",
+    "value": "UY"
+  },
+  {
+    "label": "乌兹别克斯坦",
+    "value": "UZ"
+  },
+  {
+    "label": "希腊",
+    "value": "GR"
+  },
+  {
+    "label": "西班牙",
+    "value": "ES"
+  },
+  {
+    "label": "西撒哈拉",
+    "value": "EH"
+  },
+  {
+    "label": "新加坡",
+    "value": "SG"
+  },
+  {
+    "label": "新喀里多尼亚",
+    "value": "NC"
+  },
+  {
+    "label": "新西兰",
+    "value": "NZ"
+  },
+  {
+    "label": "匈牙利",
+    "value": "HU"
+  },
+  {
+    "label": "休达及梅利利亚",
+    "value": "EA"
+  },
+  {
+    "label": "叙利亚",
+    "value": "SY"
+  },
+  {
+    "label": "牙买加",
+    "value": "JM"
+  },
+  {
+    "label": "亚美尼亚",
+    "value": "AM"
+  },
+  {
+    "label": "也门",
+    "value": "YE"
+  },
+  {
+    "label": "伊拉克",
+    "value": "IQ"
+  },
+  {
+    "label": "伊朗",
+    "value": "IR"
+  },
+  {
+    "label": "以色列",
+    "value": "IL"
+  },
+  {
+    "label": "意大利",
+    "value": "IT"
+  },
+  {
+    "label": "印度",
+    "value": "IN"
+  },
+  {
+    "label": "印度尼西亚",
+    "value": "ID"
+  },
+  {
+    "label": "英国",
+    "value": "GB"
+  },
+  {
+    "label": "英属维尔京群岛",
+    "value": "VG"
+  },
+  {
+    "label": "英属印度洋领地",
+    "value": "IO"
+  },
+  {
+    "label": "约旦",
+    "value": "JO"
+  },
+  {
+    "label": "越南",
+    "value": "VN"
+  },
+  {
+    "label": "赞比亚",
+    "value": "ZM"
+  },
+  {
+    "label": "泽西岛",
+    "value": "JE"
+  },
+  {
+    "label": "乍得",
+    "value": "TD"
+  },
+  {
+    "label": "直布罗陀",
+    "value": "GI"
+  },
+  {
+    "label": "智利",
+    "value": "CL"
+  },
+  {
+    "label": "中非共和国",
+    "value": "CF"
+  },
+  {
+    "label": "Eurozone",
+    "value": "EZ"
+  }
+]

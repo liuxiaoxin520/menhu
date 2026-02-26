@@ -1,0 +1,180 @@
+/* 产品简介 */
+.intro-box{
+  box-sizing: border-box;
+  width: 100%;
+  padding: 30px;
+  background-color: #f5f5f5;
+}
+
+.intro-box .intro-content{
+  width: 1200px;
+  margin: 20px auto;
+}
+
+.intro-box .intro-content .content-title{
+  font-size: 26px;
+  font-weight: bold;
+  border-left: 5px solid var(--theme-color);
+  padding: 0 5px;
+  margin-top: 20px;
+ }
+
+ .intro-box .intro-content .content-en{
+  font-size: 26px;
+  margin-top: 10px;
+  color: #e0e0e0;
+ }
+
+ .intro-box .intro-content .content-left{
+  display: flex;
+  justify-content: space-between;
+  width: 46%;
+  margin-top: 30px;
+ }
+
+ .intro-box .intro-content .content-left .pic-thumbnail{
+  display: block;
+  width: 160px;
+  height: 380px;
+  object-fit: object-fit;
+  overflow-y: scroll;
+  overflow-x: hidden;
+ }
+
+ .intro-box .intro-content .content-left .pic-thumbnail::-webkit-scrollbar{
+    width: 5px;
+ }
+
+ .intro-box .intro-content .content-left .pic-thumbnail::-webkit-scrollbar-thumb{
+    border-radius: 50px;
+    background: #e5e5e5;
+}
+
+
+ .intro-box .intro-content .content-left .pic-thumbnail .thumbnail-img{
+  display: block;
+  object-fit: fill;
+  width: 120px;
+  height: 120px;
+  margin: 10px 20px;
+  cursor: pointer;
+ }
+
+ .pic-big-box{
+    display: block;
+    width: 380px;
+    height: 380px;
+    background-color: white;
+ }
+
+
+ .intro-box .intro-content .content-left .pic-big{
+    display: block;
+    object-fit: object-fit;
+    width: 340px;
+    height: 340px;
+    margin: 20px;
+ }
+
+ .intro-box .intro-content .content-right{
+  width: 46%;
+  margin-top: 30px;
+ }
+
+
+ .intro-box .intro-content .content-right .desc-title{
+  font-size: 22px;
+  font-weight: bold;
+ }
+
+ .intro-box .intro-content .content-right .desc-detail{
+  font-size: 16px;
+  margin: 30px 0;
+  line-height: 28px;
+  text-align: justify;
+ }
+
+ .intro-box .intro-content .content-right .desc-btn{
+  font-size: 20px;
+  width: 160px;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  background-color: var(--theme-color);
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+ }
+
+/* 产品特点 */
+.peculiarity-box{
+  box-sizing: border-box;
+  width: 100%;
+  padding: 30px 0;
+ }
+
+.peculiarity-box .peculiarity-content .content-title{
+  font-size: 26px;
+  font-weight: bold;
+  border-left: 5px solid var(--theme-color);
+  padding: 0 5px;
+  margin-top: 20px;
+ }
+
+.peculiarity-box .peculiarity-content .content-text{
+  font-size: 16px;
+  margin: 20px 0;
+  line-height: 30px;
+}
+
+ .peculiarity-box .peculiarity-content .content-en{
+  font-size: 26px;
+  margin-top: 10px;
+  color: #e0e0e0;
+ }
+.peculiarity-img{
+  width: 100%;
+  height: auto;
+  object-fit: object-fit;
+  margin-top: 30px;
+}
+
+ /* 产品参数 */
+ .args-box{
+  box-sizing: border-box;
+  width: 100%;
+  padding: 30px 0;
+  margin-bottom: 20px;
+ }
+
+ .args-box .args-content .content-title{
+  font-size: 26px;
+  font-weight: bold;
+  border-left: 5px solid var(--theme-color);
+  padding: 0 5px;
+ }
+
+ .args-box .args-content .content-en{
+  font-size: 26px;
+  margin-top: 10px;
+  color: #e0e0e0;
+ }
+
+ table{
+  width: 100%;
+  border-color: #e5e5e5;
+  margin-top: 30px;
+ }
+
+ thead tr{
+  font-size: 20px;
+  background-color: rgb(11, 151, 104);
+  color: white;
+  height: 60px;
+ }
+
+ tbody tr{
+  height: 60px;
+  text-align: center;
+  font-size: 18px;
+ }

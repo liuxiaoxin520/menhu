@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="史东瑞文,武汉史东瑞文信息技术有限公司,软件服务商,软件解决方案,系统解决方案,软件研发,软件开发,软件定制,物联网,物联网平台,GIS平台,物联网解决方案,北斗,北斗定位,结合北斗系统解决方案、智慧工地,智慧铁路,智慧城市,北斗定位,北斗定位终端,无人机,软件公司,软件研发,软件开发公司,软件研发公司">
+  <meta name="description" content="致力于涵盖北斗高精度定位和地理信息系统（GIS）业务领域的创新开发与实践。我们已成功完成多项具有代表性的案例项目，包括但不限于以北斗高精度定位为基础的《铁路人身安全防护解决方案》、《智慧工地解决方案》、《无人机飞控解决方案》等。">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/topnav.css">
+  <link rel="stylesheet" href="../css/index.css">
+  <link rel="stylesheet" href="../css/gisPlatform.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <script src="../js/jquery-1.11.3.min.js"></script>
+  <script src="../js/swiper/swiper-bundle.min.js"></script>
+  <script src="../js/common.js"></script>
+  <link rel="stylesheet" href="../js/swiper/swiper-bundle.min.css">
+  <title>史冬瑞文信息 | gis平台</title>
+</head>
+
+<body>
+  <div class="outer-contain">
+    <div class="top-nav-box">
+      <script>
+        $(".top-nav-box").load("./common/topnav.html");
+        setTimeout(() => {
+          $('.nav-list').find('li').eq(2).find('a').addClass('activeNav')
+        }, 50)
+      </script>
+    </div>
+    <div class="top-banner">
+      <img src="../images/gis/banner01.jpg" alt="">
+    </div>
+
+    <div class="sceen-theme-box">
+      <ul class="sceen-theme">
+        <div class="sceen-theme-list flexBetween">
+          <li><a class="toAboutUs aboutUs secondMenu">产品架构</a></li>
+          <li><a class="toIot iotPlant secondMenu">我们的能力</a></li>
+          <li><a class="toGis gisPlant secondMenu">三维场景案例</a></li>
+        </div>
+      </ul>
+    </div>
+
+    <div id="toAboutUs">
+      <div class="theme-title">产品体系结构图</div>
+      <div class="gisPlatform-themeone">
+        <img class="architecture-pic" src="../images/gis/jiegoutu.jpg" alt="">
+      </div>
+    </div>
+
+    <div id="toIot" class="color-bg-area">
+      <div class="theme-title">我们具备的能力</div>
+      <div class="gisPlatform-themetwo">
+        <div class="swiper-theme">
+          <ul class="swiper-theme-list">
+            <li onclick="changeSwiper(0)">
+              <img class="imgDef" src="../images/gis/ability1.png" alt="">
+              <img class="imgActive" src="../images/gis/ability1Active.png" alt="">
+              <p>三维空间可视化</p>
+            </li>
+            <li onclick="changeSwiper(1)">
+              <img class="imgDef" src="../images/gis/ability2.png" alt="">
+              <img class="imgActive" src="../images/gis/ability2Active.png" alt="">
+              <p>矢量数据标绘和管理</p>
+            </li>
+            <li onclick="changeSwiper(2)">
+              <img class="imgDef" src="../images/gis/ability3.png" alt="">
+              <img class="imgActive" src="../images/gis/ability3Active.png" alt="">
+              <p>场景数据特效</p>
+            </li>
+            <li onclick="changeSwiper(3)">
+              <img class="imgDef" src="../images/gis/ability4.png" alt="">
+              <img class="imgActive" src="../images/gis/ability4Active.png" alt="">
+              <p>场景工具和交互</p>
+            </li>
+            <li onclick="changeSwiper(4)">
+              <img class="imgDef" src="../images/gis/ability5.png" alt="">
+              <img class="imgActive" src="../images/gis/ability5Active.png" alt="">
+              <p>空间分析</p>
+            </li>
+          </ul>
+        </div>
+        <div class="swiper-box">
+          <div class="slide-box">
+            <img src="../images/gis/abilityBg1.jpg" alt="">
+            <div class="slide-info">
+              <p>
+                可以提供多类时空数据的三维可视化效果，包括影像、高程、矢量、实景和三维模型等。可以支持多种标准服务和数据接入，例如OGC、TMS、MapBox和3DTiles等。Mars3D可以逼真地呈现三维地形、倾斜摄影、BIM、人工精模等各类场景。
+              </p>
+            </div>
+          </div>
+          <div class="slide-box">
+            <img src="../images/gis/abilityBg2.jpg" alt="">
+
+            <div class="slide-info">
+              <p>
+                支持多种矢量数据的标绘和管理，包括点、线、面、体、模型和军事标绘等。同时，展示的数据可以进行统一风格的API调用和样式设置，支持标准GeoJSON格式数据的导入和导出，对数据的有效管理和利用提供重要的支持和保障。
+              </p>
+            </div>
+          </div>
+          <div class="slide-box">
+            <img src="../images/gis/abilityBg3.jpg" alt="">
+            <div class="slide-info">
+              <p>可以提供多种环境特效，例如雨雪雾、光照、大气层、泛光和夜视等效果，以及支持粒子、动态点、流动线、闪烁和扫描等多种特效，场景特效和数据特效在各自领域都是非常有用的工具，能够增强视觉体验、提高数据理解能力。
+              </p>
+            </div>
+          </div>
+          <div class="slide-box">
+            <img src="../images/gis/abilityBg4.jpg" alt="">
+            <div class="slide-info">
+              <p>
+                提供了Popup鼠标单击弹窗、Tooltip鼠标移入弹窗、右键菜单的内置工具，可以方便的对地图、图层、数据进行绑定和交互。提供了状态栏、导航球、比例尺、分屏比对、卷帘比对等多种场景工具；提供空中、室内、行人步行、车辆贴地等多种飞行漫游路线功能。
+              </p>
+            </div>
+          </div>
+          <div class="slide-box">
+            <img src="../images/gis/abilityBg5.jpg" alt="">
+            <div class="slide-info">
+              <p>支持距离、面积、高度、角度、剖面、体积等多种量测分析功能，同时提供通视、可视域、缓冲、日照、坡度坡向和淹没分析等功能。此外，还支持等高线、天际线、地表透明、地形开挖、模型剖切、模型裁剪、模型开挖等功能。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="main-contain">
+      <div id="toGis">
+        <div class="theme-title">三维场景案例</div>
+        <div class="gisPlatform-themethree">
+          <div class="case-list">
+            <a href="http://mars3d.cn/" target="_blank">
+              <div class="case-item">
+                <img class="case-pic" src="../images/gis/anli1.jpg" alt="">
+                <div class="case-title">创建地图</div>
+              </div>
+            </a>
+            <a href="http://mars3d.cn/" target="_blank">
+              <div class="case-item">
+                <img class="case-pic" src="../images/gis/anli2.jpg" alt="">
+                <div class="case-title">路径规划</div>
+              </div>
+            </a>
+            <a href="http://mars3d.cn/" target="_blank">
+              <div class="case-item">
+                <img class="case-pic" src="../images/gis/anli3.jpg" alt="">
+                <div class="case-title">空间运算</div>
+              </div>
+            </a>
+            <a href="http://mars3d.cn/" target="_blank">
+              <div class="case-item">
+                <img class="case-pic" src="../images/gis/anli4.jpg" alt="">
+                <div class="case-title">图上标绘</div>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="footer"></div>
+    <div class="connection-box"></div>
+    <script>
+      $(".footer").load("./common/footer.html");
+      $(".connection-box").load("./common/connection.html");
+    </script>
+  </div>
+
+  <!-- 我们具备的能力 -->
+  <script>
+    let switchIndex = 0;
+    changeSwiper(switchIndex)
+
+    // 循环播放
+    function loopBanner() {
+      if (switchIndex > 4) {
+        switchIndex = 0
+      } else {
+        switchIndex += 1
+      }
+      changeSwiper(switchIndex)
+    }
+    let inter = setInterval(loopBanner, 5000)
+
+    $('.swiper-box').mouseover(function () {
+      clearInterval(inter)
+    })
+
+    $('.swiper-box').mouseout(function () {
+      inter = setInterval(loopBanner, 5000)
+    })
+
+    function changeSwiper(index) {
+      switchIndex = index;
+      $('.swiper-theme-list').find('li').eq(index).css('border-bottom', '3px solid var(--theme-color)')
+      $('.swiper-theme-list').find('li').eq(index).find('.imgDef').css('display', 'none')
+      $('.swiper-theme-list').find('li').eq(index).find('.imgActive').css('display', 'block')
+      $('.swiper-theme-list').find('li').eq(index).siblings().find('.imgDef').css('display', 'block')
+      $('.swiper-theme-list').find('li').eq(index).siblings().find('.imgActive').css('display', 'none')
+      
+      $('.swiper-theme-list').find('li').eq(index).siblings().css('border-bottom', '3px solid transparent')
+
+      $('.swiper-box').find('.slide-box').eq(index).siblings().css('display', 'none')
+      $('.swiper-box').find('.slide-box').eq(index).css('display', 'block')
+    }
+  </script>
+
+  <!-- 导航栏根据位置改变标签颜色 -->
+  <script type="text/javascript">
+    $(function () {
+      var arr = new Array(".aboutUs", ".iotPlant", ".gisPlant");
+
+      $(window).scroll(function () {
+        // 导航固定
+        if ($(document).scrollTop() > $('.sceen-theme-box').offset().top - 80) {
+          $('.sceen-theme').css('position', 'fixed')
+          $('.sceen-theme').css('top', '80px')
+          $('.sceen-theme').css('background', '#f5faff')
+        } else {
+          $('.sceen-theme').css('position', 'absolute')
+          $('.sceen-theme').css('top', '0px')
+          $('.sceen-theme').css('background', '#ffffff')
+        }
+        if ($(document).scrollTop() > 0) {
+          $('.top-nav').css('position', 'fixed')
+          $('.top-nav').css('top', '0')
+        } else {
+          $('.top-nav').css('position', 'absolute')
+          $('.top-nav').css('top', '0px')
+        }
+
+        // 导航添加样式
+        if ($(document).scrollTop() + 140 < $('#toAboutUs').offset().top && $(document).scrollTop()) {
+          for (let i = 0; i < arr.length; i++) {
+            $(arr[i]).removeClass("sceenActive")
+          }
+        } else if ($(document).scrollTop() + 140 >= $('#toAboutUs').offset().top && $(document).scrollTop() + 140 < $('#toIot').offset().top) {
+          for (let i = 0; i < arr.length; i++) {
+            if (".aboutUs" !== arr[i]) {
+              $(arr[i]).removeClass("sceenActive")
+            } else {
+              $(arr[i]).addClass("sceenActive")
+            }
+          }
+        } else if ($(document).scrollTop() + 140 >= $('#toIot').offset().top && $(document).scrollTop() + 140 < $('#toGis').offset().top) {
+          for (let i = 0; i < arr.length; i++) {
+            if (".iotPlant" !== arr[i]) {
+              $(arr[i]).removeClass("sceenActive")
+            } else {
+              $(arr[i]).addClass("sceenActive")
+            }
+          }
+        } else if ($(document).scrollTop() + 140 >= $('#toGis').offset().top && $(document).scrollTop() + 140) {
+          for (let i = 0; i < arr.length; i++) {
+            if (".gisPlant" !== arr[i]) {
+              $(arr[i]).removeClass("sceenActive")
+            } else {
+              $(arr[i]).addClass("sceenActive")
+            }
+          }
+        }
+      })
+    })
+  </script>
+</body>
+
+</html>

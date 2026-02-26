@@ -1,0 +1,188 @@
+<div class="connection-list">
+  <div class="connection-item" onmouseover="showConnectionDetail(1)" onmouseout="hideConnectionDetail(1)">
+    <img src="../../images/common/connection-icon1.png" class="connection-icon" alt="">
+    <div class="connection-text">联系电话</div>
+  </div>
+  <div class="connection-item" onmouseover="showConnectionDetail(2)">
+    <img src="../../images/common/connection-icon2.png" class="connection-icon" alt="">
+    <div class="connection-text">商务咨询</div>
+  </div>
+  <div class="connection-item" onmouseover="showConnectionDetail(3)" onmouseout="hideConnectionDetail(3)">
+    <img src="../../images/common/connection-icon3.png" class="connection-icon" alt="">
+    <div class="connection-text">技术支持</div>
+  </div>
+  <div class="connection-item" onclick="toTop()">
+    <img src="../../images/common/connection-icon4.png" class="connection-icon" alt="">
+    <div class="connection-text">回到顶部</div>
+  </div>
+
+  <div class="connection-detail1" onmouseover="showConnectionDetail(1)" onmouseout="hideConnectionDetail(1)">联系电话：15527951083 (商务)</div>
+  <div class="connection-detail2" onmouseover="showConnectionDetail(2)">
+    <img class="close-icon" src="../../images/common/closeIcon.png" alt="" onclick="hideConnectionDetail(2)">
+    <div class="connection-title">商务咨询</div>
+    <div class="connection-form">
+      <div class="connection-form-item">
+        <div class="connection-form-tip">姓名：</div>
+        <input class="connection-form-input" type="text" placeholder="请输入您的姓名" name="" id=""></input>
+      </div>
+      <div class="connection-form-item">
+        <div class="connection-form-tip">公司：</div>
+        <input class="connection-form-input" type="text" placeholder="请填写您的公司全称" name="" id=""></input>
+      </div>
+      <div class="connection-form-item">
+        <div class="connection-form-tip">电话：</div>
+        <input class="connection-form-input" type="text" placeholder="请输入7-11位电话号" name="" id=""></input>
+      </div>
+      <div class="connection-form-item">
+        <div class="connection-form-tip">邮箱：</div>
+        <input class="connection-form-input" type="text" placeholder="请输入正确格式邮箱" name="" id=""></input>
+      </div>
+      <div class="connection-form-item">
+        <div class="connection-form-tip">留言：</div>
+        <textarea class="connection-form-input" placeholder="请输入留言" name="" id=""></textarea>
+      </div>
+      <div class="connection-form-submit" onclick="submitForm()">提交</div>
+    </div>
+  </div>
+  <div class="connection-detail3" onmouseover="showConnectionDetail(3)" onmouseout="hideConnectionDetail(3)">技术交流：微信号wsmbdxhj621</div>
+</div>
+<script>
+  // 回到顶部
+  function toTop(){
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    })
+  }
+
+  // 显示信息
+  function showConnectionDetail(num) {
+    $('.connection-detail' + num).show();
+  }
+
+  // 隐藏信息
+  function hideConnectionDetail(num) {
+    $('.connection-detail' + num).hide();
+  }
+
+  // 提交商务咨询表单
+  function submitForm(){
+    alert('提交成功')
+  }
+</script>
+<style>
+  .connection-list {
+    position: fixed;
+    right: 20px;
+    bottom: 100px;
+    z-index: 600;
+  }
+  .connection-item{
+    padding: 5px;
+    margin: 10px 0;
+    border-radius: 5px;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .connection-icon{
+    display: block;
+    width: 30px;
+    height: 30px;
+    margin: 0 auto;
+    margin-bottom: 5px;
+  }
+  .connection-text{
+    color: #666;
+  }
+
+  .connection-detail1{
+    position: absolute;
+    top: 10px;
+    right: 75px;
+    padding: 23px 20px;
+    background: white;
+    width: 252px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    font-size: 16px;
+    border-radius: 5px;
+    display: none;
+  }
+
+  .connection-detail2{
+    position: absolute;
+    top: 87px;
+    right: 75px;
+    padding: 23px 20px;
+    background: white;
+    width: 190px;
+    height: fit-content;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    font-size: 16px;
+    border-radius: 5px;
+    display: none;
+  }
+
+  .close-icon{
+    width: 22px;
+    height: 22px;
+    display: block;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    cursor: pointer;
+  }
+
+  .connection-title{
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .connection-form-item{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: 10px 0;
+    align-items: center;
+  }
+
+  .connection-form-tip{
+    font-size: 12px;
+    color: #666;
+    width: 50px;
+  }
+
+  .connection-form-input{
+    border: 1px solid #e5e5e5;
+    padding: 5px;
+    flex:1
+  }
+
+  .connection-form-submit{
+    width: 100%;
+    height: 32px;
+    line-height: 32px;
+    font-size: 14px;
+    text-align: center;
+    background: var(--theme-color);
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+  }
+
+  .connection-detail3{
+    position: absolute;
+    top: 162px;
+    right: 75px;
+    padding: 23px 20px;
+    background: white;
+    width: 254px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    font-size: 16px;
+    border-radius: 5px;
+    display: none;
+  }
+</style>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="史东瑞文,武汉史东瑞文信息技术有限公司,软件服务商,软件解决方案,系统解决方案,软件研发,软件开发,软件定制,物联网,物联网平台,GIS平台,物联网解决方案,北斗,北斗定位,结合北斗系统解决方案、智慧工地,智慧铁路,智慧城市,北斗定位,北斗定位终端,无人机,软件公司,软件研发,软件开发公司,软件研发公司">
+  <meta name="description" content="致力于涵盖北斗高精度定位和地理信息系统（GIS）业务领域的创新开发与实践。我们已成功完成多项具有代表性的案例项目，包括但不限于以北斗高精度定位为基础的《铁路人身安全防护解决方案》、《智慧工地解决方案》、《无人机飞控解决方案》等。">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/topnav.css">
+  <link rel="stylesheet" href="../css/productTwo.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <script src="../js/jquery-1.11.3.min.js"></script>
+  <script src="../js/swiper/swiper-bundle.min.js"></script>
+  <link rel="stylesheet" href="../js/swiper/swiper-bundle.min.css">
+  <title>史冬瑞文信息 | 硬件产品展示</title>
+</head>
+
+<body>
+  <div class="outer-contain">
+    <div class="top-nav-box">
+      <script>
+        $(".top-nav-box").load("./common/topnav.html");
+        setTimeout(() => {
+          $('.nav-list').find('li').eq(4).find('a').addClass('activeNav')
+          $('.product-second-menu').find('a').eq(0).removeClass('activeNav')
+          $('.product-second-menu').find('a').eq(1).addClass('activeNav')
+        }, 50)
+      </script>
+    </div>
+    <div class="top-banner">
+      <img src="../images/product/hardwareBanner.jpg" alt="">
+    </div>
+
+    <div class="main-contain">
+      <div class="theme-title">我们的硬件产品</div>
+      <div class="product-list">
+        <a href="../views/productZeyuDetail.html">
+          <div class="product-item">
+            <img src="../images/product/zeyu/hargane.jpg" class="product-img" />
+            <div class="product-title">泽虞(一代)</div>
+            <div class="product-text">水环境、水生态全自动监测设备</div>
+          </div>
+          </a>
+        <a href="../views/productTwoDetail.html">
+        <div class="product-item">
+          <img src="../images/product/product1.jpg" class="product-img" />
+          <div class="product-title">智能安全帽</div>
+          <div class="product-text">北斗高精度定位智能安全帽</div>
+        </div>
+        </a>
+        <a href="../views/productThreeDetail.html">
+          <div class="product-item">
+            <img src="../images/product/product2.png" class="product-img" />
+            <div class="product-title">TK1310</div>
+            <div class="product-text">TK1310 车载定位终端</div>
+          </div>
+        </a>
+        <!-- <a href="../views/productThreeDetail.html">
+          <div class="product-item">
+            <img src="../images/product/product4.jpg" class="product-img" />
+            <div class="product-title">巡检无人机</div>
+            <div class="product-text">智慧巡检无人机</div>
+          </div>
+        </a> -->
+      </div>
+    </div>
+    <div class="footer"></div>
+    <div class="connection-box"></div>
+    <script>
+      $(".footer").load("./common/footer.html");
+      $(".connection-box").load("./common/connection.html");
+    </script>
+  </div>
+  <script>
+    $(window).scroll(function () {
+      if ($(document).scrollTop() > 0) {
+        $('.top-nav').css('position', 'fixed')
+        $('.top-nav').css('top', '0')
+      } else {
+        $('.top-nav').css('position', 'absolute')
+        $('.top-nav').css('top', '0px')
+      }
+    })
+  </script>
+</body>
+
+</html>

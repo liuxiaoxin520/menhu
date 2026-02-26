@@ -1,0 +1,42 @@
+.footer {
+  height: fit-content;
+}
+
+.page-footer {
+  width: 100%;
+  background-color: #000;
+}
+
+.footer-info-list {
+  padding: 60px 0px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-around;
+}
+
+.footer-info-list .logo {
+  display: block;
+  width: 100px;
+  height: 40px;
+}
+
+.footer-info-list ul .line {
+  width: 20px;
+  height: 4px;
+  background-color: var(--theme-color);
+  margin-top: 10px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+}
+
+.footer-info-list ul p {
+  font-size: 18px;
+  color: white;
+}
+
+.footer-info-list ul li {
+  font-size: 16px;
+  color: #999;
+  margin-top: 20px;
+  cursor: pointer;
+}

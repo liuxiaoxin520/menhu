@@ -1,0 +1,218 @@
+<style>
+  #certify {
+    position: relative;
+    width: 1200px;
+    height: 500px;
+    margin: 0 auto;
+    cursor: pointer;
+    overflow: hidden;
+  }
+
+  #certify .swiper-slide {
+    width: 900px;
+    height: 500px;
+    background: #fff;
+  }
+
+  #certify .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    background: #fff;
+  }
+
+  .swiper-container1 {
+    width: 100%;
+    height: 100%;
+    --swiper-theme-color: var(--theme-color);
+    /* 设置Swiper风格 */
+    --swiper-navigation-color: var(--theme-color);
+    --swiper-navigation-size: 30px;
+  }
+
+  .swiper-container1 .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+
+    /* Center slide text vertically */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+    transition: 300ms;
+    transform: scale(0.8);
+  }
+
+  .button-prev {
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-top: -25px;
+    background-color: rgba(0, 0, 0, .5);
+    z-index: 400;
+    transition: all .5s linear;
+  }
+
+  .button-next {
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 50px;
+    height: 50px;
+    margin-top: -25px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, .5);
+    z-index: 400;
+    transition: all .5s linear
+  }
+
+  .arrow-left {
+    display: block;
+    width: 36px;
+    height: 36px;
+    padding: 7px 5px 7px 9px;
+    transform: rotate(180deg);
+  }
+
+  .arrow-right {
+    display: block;
+    width: 36px;
+    height: 36px;
+    padding: 7px 5px 7px 9px;
+  }
+
+  .big {
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, .6);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    display: none;
+  }
+
+  .big_img {
+    width: 100%;
+    height: 100%;
+    object-fit: scale-down;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+  }
+</style>
+<div id="certify">
+  <div class="button-prev" onclick="swiperPrev()">
+    <img class="arrow-left" src="../../images/common/arrow-right.png" alt="">
+  </div>
+  <div class="button-next" onclick="swiperNext()">
+    <img class="arrow-right" src="../../images/common/arrow-right.png" alt="">
+  </div>
+  <div class="swiper-container1">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="../../images/index/anli10.jpg" alt=""></div>
+      <!-- <div class="swiper-slide"><img src="../../images/index/anli11.jpg" alt=""></div> -->
+      <div class="swiper-slide"><img src="../../images/index/anli01.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="../../images/index/anli02.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="../../images/index/anli03.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="../../images/index/anli04.jpg" alt=""></div>
+
+      
+      <!-- <div class="swiper-slide"><img src="../../images/index/anli05.jpg" alt=""></div> -->
+    </div>
+    <!-- Add Pagination -->
+    <!-- <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div> -->
+    <!-- <div class="swiper-pagination"></div> -->
+  </div>
+</div>
+
+<script>
+  $('#certify').mouseover(function () {
+    $('.button-prev').css('opacity', '1');
+    $('.button-next').css('opacity', '1');
+  })
+
+  $('#certify').mouseout(function () {
+    $('.button-prev').css('opacity', '0');
+    $('.button-next').css('opacity', '0');
+  })
+
+  // 小图点击放大
+  $(".swiper-slide img").click(function () {
+    // 获取当前点击小图的src
+    let imgSrc = $(this).attr("src");
+    // 将获取到的src赋值到大图显示区域img的src里
+    $(".big_img").attr("src", imgSrc);
+    // 显示大图区域
+    $(".big").show();
+  })
+
+  // 隐藏大图显示区域
+  $(".big").click(function () {
+    $(this).hide();
+  })
+
+
+  var certifySwiper = new Swiper('#certify .swiper-container1', {
+    watchSlidesProgress: true,
+    slidesPerView: 'auto',
+    centeredSlides: true,
+    loop: true,
+    loopedSlides: 4,
+    autoplay: { disableOnInteraction: false, delay: 5000 },
+    on: {
+      progress: function (progress) {
+        for (i = 0; i < this.slides.length; i++) {
+          var slide = this.slides.eq(i);
+          var slideProgress = this.slides[i].progress;
+          modify = 1;
+          if (Math.abs(slideProgress) > 1) {
+            modify = 0;
+          }
+          translate = slideProgress * modify * 400 + 'px';
+          scale = 1 - Math.abs(slideProgress) / 5;
+          zIndex = 50 - Math.abs(Math.round(10 * slideProgress));
+          slide.transform('translateX(' + translate + ') scale(' + scale + ')');
+          slide.css('zIndex', zIndex);
+          slide.css('opacity', 1);
+          if (Math.abs(slideProgress) > 3) {
+            slide.css('opacity', 0);
+          }
+        }
+      },
+      // setTransition: function(transition) {
+      // 	for (var i = 0; i < this.slides.length; i++) {
+      // 		var slide = this.slides.eq(i)
+      // 		slide.transition(transition);
+      // 	}
+
+      // }
+    }
+  })
+
+  // 轮播图前进
+  function swiperPrev() {
+    certifySwiper.slidePrev()
+  }
+  // 轮播图后退
+  function swiperNext() {
+    certifySwiper.slideNext();
+  } 
+</script>

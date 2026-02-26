@@ -1,0 +1,132 @@
+/* 概况 */
+.iotPlatform-themeone{
+  background: #f3f4f9;
+  padding: 20px 0 50px 0;
+}
+
+.iotPlatform-themeone .content-area{
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.iotPlatform-themeone .content-area .list{
+  width: 600px;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+
+.iotPlatform-themeone .content-area .title{
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.iotPlatform-themeone .content-area .list .item .item-title{
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.iotPlatform-themeone .content-area .list .item .item-content{
+  font-size: 20px;
+  line-height: 32px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+
+/* 架构 */
+.iotPlatform-themetwo .architecture-pic{
+  display: block;
+  width: 1200px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* 能力 */
+.iotPlatform-themethree .ability-list{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.iotPlatform-themethree .ability-list .ability-item{
+  width: calc(50% - 90px);
+  margin: 10px;
+  background-color: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 30px;
+  cursor: pointer;
+}
+
+.iotPlatform-themethree .ability-list .ability-item:hover{
+  transform-origin: center;
+  transform: translateY(-10px);
+  transition-duration: 0.5s;
+}
+
+.iotPlatform-themethree .ability-list .ability-item .ability-icon{
+  display: block;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+}
+
+.iotPlatform-themethree .ability-list .ability-item .ability-title{
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--font-color);
+  margin: 25px 0;
+  text-align: center;
+}
+
+.iotPlatform-themethree .ability-list .ability-item .ability-content{
+  font-size: 18px;
+  color: var(--font-color);
+  text-align: center;
+  line-height: 30px;
+}
+
+
+/* 优势 */
+.iotPlatform-themefore{
+  margin-bottom: 40px;
+}
+
+.iotPlatform-themefore .advantage-list{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.iotPlatform-themefore .advantage-list .advantage-item{
+  width: 480px;
+  height: 110px;
+  padding: 32px 50px;
+  margin: 10px;
+  background: linear-gradient(95deg,#f3edff .09%,#f9f9fe 53.35%,#eaf6fd 100.34%);
+  border-radius: 8px;
+}
+
+.iotPlatform-themefore .advantage-list .advantage-item:hover{
+  transform-origin: center;
+  transform: scale(1.03);
+  transition-duration: 0.5s;
+}
+
+.iotPlatform-themefore .advantage-list .advantage-item .advantage-title{
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: var(--font-color);
+}
+
+.iotPlatform-themefore .advantage-list .advantage-item .advantage-content{
+  font-size: 18px;
+  line-height: 30px;
+  color: var(--font-color);
+}
